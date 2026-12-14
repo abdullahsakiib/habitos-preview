@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HabitOS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="HabitOS">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A6B74"/>
-      <stop offset="0.55" stop-color="#8E5FE2"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06333B"/>
+      <stop offset="0.55" stop-color="#0A7C86"/>
       <stop offset="1" stop-color="#12B981"/>
     </linearGradient>
+    <radialGradient id="body" cx="35%" cy="28%" r="85%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="55%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0A7C86"/>
+    </radialGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#g)"/>
-  <circle cx="52" cy="10" r="16" fill="#FFFFFF" opacity="0.1"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Manrope, Inter, system-ui, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">H</text>
-  <circle cx="32" cy="51" r="2.6" fill="#FFFFFF" opacity="0.9"/>
+  <rect width="100" height="100" rx="24" fill="url(#bg)"/>
+  <path d="M50 22 C50 14 56 9 64 9 C64 17 59 22 50 22 Z" fill="#22C55E"/>
+  <path d="M50 22 C50 15 45 11 38 11 C38 18 42 22 50 22 Z" fill="#4ADE80"/>
+  <ellipse cx="50" cy="60" rx="32" ry="30" fill="url(#body)"/>
+  <ellipse cx="50" cy="73" rx="17" ry="13" fill="#ECFDF5"/>
+  <path d="M42 73 L48 79 L59 66" stroke="#0E7C86" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="39" cy="56" r="4" fill="#06333B"/>
+  <circle cx="61" cy="56" r="4" fill="#06333B"/>
+  <circle cx="40.4" cy="54.6" r="1.3" fill="#FFFFFF"/>
+  <circle cx="62.4" cy="54.6" r="1.3" fill="#FFFFFF"/>
+  <ellipse cx="30" cy="64" rx="4.4" ry="2.8" fill="#FDA4AF" opacity="0.85"/>
+  <ellipse cx="70" cy="64" rx="4.4" ry="2.8" fill="#FDA4AF" opacity="0.85"/>
+  <path d="M45 63 Q50 67.5 55 63" stroke="#06333B" stroke-width="2.4" stroke-linecap="round" fill="none"/>
 </svg>
