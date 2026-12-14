@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HabitOS">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A6B74"/>
+      <stop offset="0.55" stop-color="#8E5FE2"/>
+      <stop offset="1" stop-color="#12B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <circle cx="52" cy="10" r="16" fill="#FFFFFF" opacity="0.1"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Manrope, Inter, system-ui, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">H</text>
+  <circle cx="32" cy="51" r="2.6" fill="#FFFFFF" opacity="0.9"/>
+</svg>
