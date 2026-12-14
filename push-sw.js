@@ -11,8 +11,8 @@ self.addEventListener('push', (event) => {
   const title = payload.title || 'HabitOS'
   const options = {
     body: payload.body || 'A gentle reminder from HabitOS.',
-    icon: '/icons/icon-192.png',
-    badge: '/icons/icon-192.png',
+    icon: './icons/icon-192.png',
+    badge: './icons/icon-192.png',
     tag: payload.tag || 'habitos-reminder',
     data: { url: payload.url || './#/notifications' },
     vibrate: [80, 40, 80],
