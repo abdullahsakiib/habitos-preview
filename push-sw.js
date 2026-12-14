@@ -8,9 +8,9 @@ self.addEventListener('push', (event) => {
   } catch {
     payload = { body: event.data ? event.data.text() : 'You have a reminder.' }
   }
-  const title = payload.title || 'HabitOS'
+  const title = payload.title || 'Kaizen'
   const options = {
-    body: payload.body || 'A gentle reminder from HabitOS.',
+    body: payload.body || 'A gentle reminder from Kaizen.',
     icon: './icons/icon-192.png',
     badge: './icons/icon-192.png',
     tag: payload.tag || 'habitos-reminder',
